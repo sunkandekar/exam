@@ -1,16 +1,16 @@
 /c/Users/HP/exam
 HP
 Total Physical Memory:         16,190 MB
-Available Physical Memory:     7,471 MB
+Available Physical Memory:     7,581 MB
 Virtual Memory: Max Size:      24,286 MB
-Virtual Memory: Available:     14,355 MB
-Virtual Memory: In Use:        9,931 MB
+Virtual Memory: Available:     14,377 MB
+Virtual Memory: In Use:        9,909 MB
 Filesystem            Size  Used Avail Use% Mounted on
 C:/Program Files/Git  182G  156G   26G  86% /
 D:                    294G  2.7G  292G   1% /d
-total 6
+total 9
 -rw-r--r-- 1 HP 197121 1263 Sep 25 11:01 Readme.md
--rw-r--r-- 1 HP 197121  376 Sep 25 11:02 script.log
+-rw-r--r-- 1 HP 197121  376 Sep 25 11:07 script.log
 -rwxr-xr-x 1 HP 197121  288 Sep 25 11:01 script.sh
 #!/bin/bash
 
